@@ -1,0 +1,22 @@
+{
+  "extName": {
+    "message": "Volume per Site",
+    "description": "Extension name."
+  },
+  "extDescription": {
+    "message": "Controls and memorizes the volume individually for each site you visit.",
+    "description": "Extension description."
+  },
+  "volumeLabel": {
+    "message": "Volume:",
+    "description": "Label for the volume control"
+  },
+  "resetButton": {
+    "message": "Reset to Default",
+    "description": "Button to reset volume"
+  },
+  "notSupported": {
+    "message": "Not supported here",
+    "description": "Message shown when current tab does not support volume control"
+  }
+}

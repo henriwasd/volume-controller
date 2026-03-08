@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h3>Volume Controller</h3>
+  </div>
+  
+  <div class="setting-row">
+    <span id="hostname" style="color: #00f3ff; word-break: break-all;">Site</span>
+  </div>
+
+  <div class="control-group">
+    <div class="volume-header">
+      <span class="volume-label" data-i18n="volumeLabel">Volume:</span>
+      <span id="volumeValue" class="volume-percent">100%</span>
+    </div>
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1">
+  </div>
+  
+  <div class="actions">
+    <button id="resetBtn" data-i18n="resetButton">Resetar para Padrão</button>
+  </div>
+  
+  <hr>
+
+  <div class="donation-container">
+    <a href="https://buymeacoffee.com/henriwasd" target="_blank" class="cyber-button" title="Buy me a coffee">
+      <span>SUPPORT THE DEVS</span> <span style="font-size: 16px;">☕</span>
+    </a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

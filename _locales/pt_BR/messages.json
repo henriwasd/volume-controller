@@ -1,0 +1,22 @@
+{
+  "extName": {
+    "message": "Volume por Site",
+    "description": "Nome da extensão."
+  },
+  "extDescription": {
+    "message": "Controla e memoriza o volume individualmente para cada site que você visita.",
+    "description": "Descrição da extensão."
+  },
+  "volumeLabel": {
+    "message": "Volume:",
+    "description": "Label para o controle de volume"
+  },
+  "resetButton": {
+    "message": "Resetar para Padrão",
+    "description": "Botão para resetar o volume"
+  },
+  "notSupported": {
+    "message": "Não suportado aqui",
+    "description": "Mensagem mostrada quando a aba atual não suporta controle de volume"
+  }
+}

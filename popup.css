@@ -1,0 +1,161 @@
+/* Base styling derived from SmartMute */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  width: 320px;
+  padding: 15px;
+  margin: 0;
+  background-color: #0b0c10;
+  color: #c5c6c7;
+  border: 1px solid #00f3ff;
+  box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: #00f3ff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px rgba(0, 243, 255, 0.5);
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 243, 255, 0.3);
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.setting-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  background: rgba(0, 243, 255, 0.05);
+  padding: 8px;
+  border-left: 3px solid #00f3ff;
+  border-right: 3px solid #00f3ff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.control-group {
+  margin-bottom: 20px;
+}
+
+.volume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.volume-percent {
+  color: #00f3ff;
+  font-weight: bold;
+  text-shadow: 0 0 3px rgba(0, 243, 255, 0.5);
+}
+
+/* Cyberpunk Range Slider */
+input[type=range] {
+  -webkit-appearance: none;
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 18px;
+  width: 18px;
+  background-color: #00f3ff;
+  box-shadow: 0 0 8px #00f3ff;
+  margin-top: -7px;
+  transition: all 0.2s ease;
+  border-radius: 0; /* Sharp edges */
+}
+
+input[type=range]::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px #00f3ff;
+}
+
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(0, 243, 255, 0.3);
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: transparent;
+  color: #00f3ff;
+  border: 1px solid #00f3ff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(0, 243, 255, 0.2);
+}
+
+button:hover {
+  background-color: #00f3ff;
+  color: #0b0c10;
+  box-shadow: 0 0 10px #00f3ff;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid rgba(0, 243, 255, 0.3);
+  margin: 15px 0;
+}
+
+/* Donation Button from SmartMute */
+.donation-container {
+  margin-top: 5px;
+  text-align: center;
+}
+
+.cyber-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  background-color: transparent;
+  color: #f7b731; /* Cyberpunk yellow/gold for support */
+  border: 1px solid #f7b731;
+  padding: 8px 20px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(247, 183, 49, 0.2);
+}
+
+.cyber-button:hover {
+  background-color: #f7b731;
+  color: #0b0c10;
+  box-shadow: 0 0 15px rgba(247, 183, 49, 0.8);
+}
